@@ -8,5 +8,5 @@
         Height="300"
         WindowStartupLocation="CenterScreen"
         Title="Pierwsze okno">
-    <TextBlock Text="Własny tekst w oknie." FontSize="32" FontWeight="Bold" />
+    <TextBlock Text="Własny tekst w oknie." FontSize="32" FontWeight="Bold" FontStyle="Italic" />
 </Window>
