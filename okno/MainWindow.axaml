@@ -8,5 +8,5 @@
         Height="300"
         WindowStartupLocation="CenterScreen"
         Title="Pierwsze okno">
-    Welcome to Avalonia!
+    Własny tekst w oknie.
 </Window>
