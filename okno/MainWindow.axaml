@@ -6,6 +6,7 @@
         x:Class="okno.MainWindow"
         Width="500"
         Height="300"
+        WindowStartupLocation="CenterScreen"
         Title="Pierwsze okno">
     Welcome to Avalonia!
 </Window>
